@@ -1,6 +1,6 @@
 # Welcome to the Dinnerware wiki
 
-**Eng** | [[Ua](https://github.com/V972/dinnerwareMod/blob/master/docs/README_uk_ua.md)] | [[Ru](https://github.com/V972/dinnerwareMod/blob/master/docs/README_ru_ru.md)]  
+**Eng** | [[Ua](https://github.com/V972/dinnerwareMod/wiki/Home_Ua)] | [[Ru](https://github.com/V972/dinnerwareMod/wiki/Home_Ru)]  
 
 <p align="center">
   <img alt="Logo" src="https://github.com/V972/dinnerwareMod/blob/master/docs/images/title.png"><br>
@@ -103,17 +103,6 @@ Additionally, colored plates (like terracotta ones) can be crafted by coloring t
 
 </details>
 
-## Images
-
-<details><summary>Click to expand</summary>
-
-![Dining Room](https://github.com/V972/dinnerwareMod/blob/master/docs/images/pretty/dining-room.png)  
-![Dining Room 2](https://github.com/V972/dinnerwareMod/blob/master/docs/images/pretty/dining-room-2.png)  
-![Public Diner](https://github.com/V972/dinnerwareMod/blob/master/docs/images/pretty/public-diner.png)  
-![Ominous Plate](https://github.com/V972/dinnerwareMod/blob/master/docs/images/pretty/obsidian_plate_eyes.gif)
-
-</details>
-
 ## Resourcepack support
 
 Blocks and items reference vanilla textures so whatever resourcepack you install will be applied to the plates as well.  
@@ -155,7 +144,7 @@ Note that adding items to this tag does not guarantee they'll be able to be eate
 ### dinnerware:fragile_plate_ignored
 
 When Fragile plates option is enabled any entity coliding with plates from the sides or from above will cause them to break.  
-However, mod provides a `dinnerware:fragile_plate_ignored` tag, which is en entity type tag. Any entity inside it will not trigger plate breaking. By default it contains `minecraft:item` and `minecraft:fishing_bobber`.
+However, mod provides a `dinnerware:fragile_plate_ignored` tag, which is an entity type tag. Any entity inside it will not trigger plate breaking. By default it contains `minecraft:item` and `minecraft:fishing_bobber`.
 
 
 `dinnerware/tags/entity_types/fragile_plate_ignored.json`
