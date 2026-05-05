@@ -1,6 +1,6 @@
 # Добро пожаловать на вики мода Dinnerware
 
-[[Eng](https://github.com/V972/dinnerwareMod/wiki)] | [[Ua](../docs/README_uk_ua.md)] | **Ru**  
+[[Eng](https://github.com/V972/dinnerwareMod/wiki)] | [[Ua](https://github.com/V972/dinnerwareMod/wiki/Home_Ua)] | **Ru**  
 
 <p align="center">
   <img alt="Логотип" src="https://github.com/V972/dinnerwareMod/blob/master/docs/images/title.png"><br>
