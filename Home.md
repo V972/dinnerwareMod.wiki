@@ -13,8 +13,8 @@ The mod adds various dinnerware to the game (just plates for now) as well as tra
 Plates can be placed, food can be put in them and eaten.
 
 You can read more here:
-* [Plates](https://github.com/V972/dinnerwareMod/blob/master/)
-* [Trays](https://github.com/V972/dinnerwareMod/blob/master/)
+* [Plates](https://github.com/V972/dinnerwareMod/wiki/Plates)
+* [Trays](https://github.com/V972/dinnerwareMod/wiki/Tray)
 
 Plates can be made out of: 
 - vanilla wood types (including nether ones and bamboo);
