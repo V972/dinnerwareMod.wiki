@@ -14,8 +14,8 @@
 Тарелки можно ставить, на них можно класть еду и есть.
 
 Детально можно ознакомиться тут:
-* [Plates](https://github.com/V972/dinnerwareMod/blob/master/)
-* [Trays](https://github.com/V972/dinnerwareMod/blob/master/)
+* [Тарелки](https://github.com/V972/dinnerwareMod/wiki/Plates_Ru)
+* [Поднос](https://github.com/V972/dinnerwareMod/wiki/Tray_Ru)
 
 Тарелки можно сделать из: 
 - ванильных видов дерева (включая адские и бамбук);
@@ -143,10 +143,8 @@ https://github.com/user-attachments/assets/a0c89c09-796a-4a2c-b504-01a7dcfdc5e1
 
 ### dinnerware:fragile_plate_ignored
 
-When Fragile plates option is enabled any entity coliding with plates from the sides or from above will cause them to break.  
-However, mod provides a `dinnerware:fragile_plate_ignored` tag, which is an entity type tag. Any entity inside it will not trigger plate breaking. By default it contains `minecraft:item` and `minecraft:fishing_bobber`.
 Когда включена опция «Хрупкие тарелки», любое столкновение сущностей с тарелками сбоку или сверху приведет к их разрушению.
-Однако мод предоставляет тег `dinnerware:fragile_plate_ignored`, который является entity type тегом. Любой тип сущности внутри него не стриггерит разрушение терелок. По умолчанию он содержит `minecraft:item` и `minecraft:fishing_bobber`.
+Однако мод предоставляет тег `dinnerware:fragile_plate_ignored`, который является entity type тегом. Любой тип сущности внутри него не стриггерит разрушение тарелок. По умолчанию он содержит `minecraft:item` и `minecraft:fishing_bobber`.
 
 
 `dinnerware/tags/entity_types/fragile_plate_ignored.json`
