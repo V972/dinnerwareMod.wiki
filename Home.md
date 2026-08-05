@@ -65,7 +65,8 @@ However, mod provides a `dinnerware:fragile_plate_ignored` tag, which is an enti
 {
   "values": [
     "minecraft:item",
-    "minecraft:fishing_bobber"
+    "minecraft:fishing_bobber",
+    "minecraft:cat"
   ]
 }
 ```
