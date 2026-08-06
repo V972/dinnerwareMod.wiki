@@ -57,7 +57,7 @@
 ### dinnerware:fragile_plate_ignored
 
 Коли увімкнено опцію «Крихкі тарілки», будь-яке зіткнення сутностей з тарілками збоку або зверху призведе до їх руйнування.
-Однак мод надає тег `dinnerware:fragile_plate_ignored`, який є entity type тегом. Будь-який тип сутності всередині нього не стригерить руйнування терілок. За замовчуванням він містить `minecraft:item` та `minecraft:fishing_bobber`.
+Однак мод надає тег `dinnerware:fragile_plate_ignored`, який є entity type тегом. Будь-який тип сутності всередині нього не стригерить руйнування терілок. За замовчуванням він містить `minecraft:item` та `minecraft:fishing_bobber` та `minecraft:cat`.
 
 
 `dinnerware/tags/entity_types/fragile_plate_ignored.json`
@@ -65,7 +65,8 @@
 {
   "values": [
     "minecraft:item",
-    "minecraft:fishing_bobber"
+    "minecraft:fishing_bobber",
+    "minecraft:cat"
   ]
 }
 ```
