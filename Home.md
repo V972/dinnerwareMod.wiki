@@ -57,7 +57,7 @@ Note that adding items to this tag does not guarantee they'll be able to be eate
 ### dinnerware:fragile_plate_ignored
 
 When Fragile plates option is enabled any entity coliding with plates from the sides or from above will cause them to break.  
-However, mod provides a `dinnerware:fragile_plate_ignored` tag, which is an entity type tag. Any entity inside it will not trigger plate breaking. By default it contains `minecraft:item` and `minecraft:fishing_bobber`.
+However, mod provides a `dinnerware:fragile_plate_ignored` tag, which is an entity type tag. Any entity inside it will not trigger plate breaking. By default it contains `minecraft:item`, `minecraft:fishing_bobber` and `minecraft:cat`.
 
 
 `dinnerware/tags/entity_types/fragile_plate_ignored.json`
