@@ -4,7 +4,7 @@
 
 <p align="center">
   <img alt="Logo" src="https://github.com/V972/dinnerwareMod/blob/master/docs/images/title.png"><br>
-  <img alt="Icon" width="400" src="https://github.com/V972/dinnerwareMod/blob/master/src/main/resources/icon.png">
+  <img alt="Icon" width="400" src="https://github.com/V972/dinnerwareMod/blob/master/common/src/main/resources/icon.png">
 </p>
 
 ## Description and Features
@@ -38,35 +38,8 @@ Blocks and items reference vanilla textures so whatever resourcepack you install
 
 </details>
 
-
 ## Customization
 
-### dinnerware:additional_food
-
-By default, only edible items are allowed on plates. This can be disabled to allow any item/block on the plate.  
-If you want to add a few items that are edible, but not compatible by default, they should be added to the `dinnerware:additional_food` item tag provided by the mod.  
-Note that adding items to this tag does not guarantee they'll be able to be eaten as that still relies on FoodProperties to be present in item.  
-
-`dinnerware/tags/items/additional_food.json`
-```json
-{
-  "values": []
-}
-```
-
-### dinnerware:fragile_plate_ignored
-
-When Fragile plates option is enabled any entity coliding with plates from the sides or from above will cause them to break.  
-However, mod provides a `dinnerware:fragile_plate_ignored` tag, which is an entity type tag. Any entity inside it will not trigger plate breaking. By default it contains `minecraft:item`, `minecraft:fishing_bobber` and `minecraft:cat`.
-
-
-`dinnerware/tags/entity_types/fragile_plate_ignored.json`
-```json
-{
-  "values": [
-    "minecraft:item",
-    "minecraft:fishing_bobber",
-    "minecraft:cat"
-  ]
-}
-```
+Mod provides a number of config options (both clientside and common) as well as several tags to tweak various aspects to you liking.  
+Included but not limited to: stack size in slots, eating mode, tweaking various other limits and enabling/disabling certain mechanics.  
+You can read more here: [Customization](https://github.com/V972/dinnerwareMod/wiki/Customization)
