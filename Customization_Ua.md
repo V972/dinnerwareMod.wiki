@@ -1,6 +1,6 @@
 # Кастомізація
 
-[<< До змісту](https://github.com/V972/dinnerwareMod/wiki/Home_Ru)
+[<< До змісту](https://github.com/V972/dinnerwareMod/wiki/Home_Ua)
 
 ## Параметри конфігурації
 
