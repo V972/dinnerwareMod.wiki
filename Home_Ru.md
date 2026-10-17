@@ -4,7 +4,7 @@
 
 <p align="center">
   <img alt="Логотип" src="https://github.com/V972/dinnerwareMod/blob/master/docs/images/title.png"><br>
-  <img alt="Иконка" width="400" src="https://github.com/V972/dinnerwareMod/blob/master/src/main/resources/icon.png">
+  <img alt="Иконка" width="400" src="https://github.com/V972/dinnerwareMod/blob/master/common/src/main/resources/icon.png">
 </p>
 
 
@@ -41,32 +41,6 @@
 
 ## Кастомизация
 
-### dinnerware:additional_food
-
-По умолчанию, только съедобные предметы можно положить на тарелки. Это тоже можно отключить в конфиге, в результате чего на тарелки можно будет класть всё что угодно.  
-Если же нужно добавить несколько съедобных предметов, которые почему-то не распознались, то их следует добавить в тег мода `dinnerware:additional_food`.  
-Учтите, что выключение настройки и/или добавление в тег не гарантирует, что предмет можно будет съесть, так как это всё ещё опирается на наличие свойства FoodProperties в предмете.
-
-`dinnerware/tags/items/additional_food.json`
-```json
-{
-  "values": []
-}
-```
-
-### dinnerware:fragile_plate_ignored
-
-Когда включена опция «Хрупкие тарелки», любое столкновение сущностей с тарелками сбоку или сверху приведет к их разрушению.
-Однако мод предоставляет тег `dinnerware:fragile_plate_ignored`, который является entity type тегом. Любой тип сущности внутри него не стриггерит разрушение тарелок. По умолчанию он содержит `minecraft:item`, `minecraft:fishing_bobber` и `minecraft:cat`.
-
-
-`dinnerware/tags/entity_types/fragile_plate_ignored.json`
-```json
-{
-  "values": [
-    "minecraft:item",
-    "minecraft:fishing_bobber",
-    "minecraft:cat"
-  ]
-}
-```
+Мод предоставляет ряд настроек (как клиентских, так и общих), а также несколько тегов, позволяющих настроить различные аспекты мода на ваш вкус.  
+Среди прочего доступны: настройка размера стеков предметов в слотах, режима поедания пищи, изменение различных лимитов, а также включение или отключение определённых механик.
+Подробнее об этом можно узнать здесь: [Кастомизация](https://github.com/V972/dinnerwareMod/wiki/Customization_Ru)
