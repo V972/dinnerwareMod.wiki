@@ -4,7 +4,7 @@
 
 <p align="center">
   <img alt="Логотип" src="https://github.com/V972/dinnerwareMod/blob/master/docs/images/title.png"><br>
-  <img alt="Иконка" width="400" src="https://github.com/V972/dinnerwareMod/blob/master/src/main/resources/icon.png">
+  <img alt="Иконка" width="400" src="https://github.com/V972/dinnerwareMod/blob/master/common/src/main/resources/icon.png">
 </p>
 
 
@@ -41,32 +41,6 @@
 
 ## Кастомізація
 
-### dinnerware:additional_food
-
-За умовчанням лише їстівні предмети можна покласти на тарілки. Це теж можна відключити в конфізі, внаслідок чого на тарілки можна буде класти все, що завгодно.  
-Якщо ж потрібно додати кілька їстівних предметів, які чомусь не розпізналися, їх слід додати в тег мода `dinnerware:additional_food`.  
-Зверніть увагу, що вимкнення налаштування та/або додавання в тег не гарантує, що предмет можна буде з'їсти, оскільки це все ще спирається на наявність властивості FoodProperties у предметі.  
-
-`dinnerware/tags/items/additional_food.json`
-```json
-{
-  "values": []
-}
-```
-
-### dinnerware:fragile_plate_ignored
-
-Коли увімкнено опцію «Крихкі тарілки», будь-яке зіткнення сутностей з тарілками збоку або зверху призведе до їх руйнування.
-Однак мод надає тег `dinnerware:fragile_plate_ignored`, який є entity type тегом. Будь-який тип сутності всередині нього не стригерить руйнування терілок. За замовчуванням він містить `minecraft:item` та `minecraft:fishing_bobber` та `minecraft:cat`.
-
-
-`dinnerware/tags/entity_types/fragile_plate_ignored.json`
-```json
-{
-  "values": [
-    "minecraft:item",
-    "minecraft:fishing_bobber",
-    "minecraft:cat"
-  ]
-}
-```
+Мод надає ряд налаштувань (як клієнтських, так і загальних), а також кілька тегів, що дозволяють налаштувати різні аспекти моди на ваш смак.
+Серед іншого: налаштування розміру стеків предметів у слотах, режиму поїдання їжі, зміна різних лімітів, а також включення або відключення певних механік.
+Докладніше про це можна дізнатися тут: [Кастомізація](https://github.com/V972/dinnerwareMod/wiki/Customization_Ua)
