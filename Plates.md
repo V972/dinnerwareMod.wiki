@@ -44,7 +44,7 @@ The placed food is rendered on the plate depending on which slots are filled (4 
 ### What can be placed on plates
 
 **By default, only edible items can be placed on the plates.** This restriction can be disabled in the config, allowing you to place anything on any plate. If you only want to add select few item without enabling everythng, you can use `dinnerware:additional_food` tag.   
-See [Customization](https://github.com/V972/dinnerwareMod/wiki#customization) for details.  
+See [Customization](https://github.com/V972/dinnerwareMod/wiki/Customization) for details.  
 
 <details><summary>View examples of non-food items on plates</summary>
 
