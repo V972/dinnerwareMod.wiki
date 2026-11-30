@@ -70,6 +70,18 @@ See [Customization](https://github.com/V972/dinnerwareMod/wiki#customization) fo
 
 </details>
 
+You can also break them with silk touch or by pushing sponges/end rods (configurable tag) into them by piston to get with food inside. Plates can be placed by dispensers and their fullness can be read by comarators.  
+Your typical shulker packagers only need to be adjusted slightly to work with plates ;)
+
+<details>
+<summary>Click to open</summary>
+
+<p align="center">
+  <img alt="Redtone Interactions" width="850" src="https://cdn.modrinth.com/data/TcN3MJnS/images/9709fb36568526fca83371d6393ab2d791ee6676.png">
+</p>
+
+</details>
+
 Lastly, if enabled in the config, plates can become fragile. Don't walk on them.  
 
 ## Recipes
@@ -88,7 +100,8 @@ Additionally, colored plates (like terracotta ones) can be crafted by coloring t
 <details><summary>Click to expand</summary>
 
 <p align="center">
-  <img alt="Crafting" width="850" src="https://github.com/V972/dinnerwareMod/blob/master/docs/images/crafting.png">
+  <img alt="Crafting" width="850" src="https://github.com/V972/dinnerwareMod/blob/master/docs/images/crafting.png"><br>
+  <sub>yes, I know the iron plate craft overlaps with the bucket, it's already fixed</sub>
 </p>
 
 </details>
