@@ -60,7 +60,7 @@
   Default: true  
   
 * **allowPickupPlates**  
-  If set to true, dispensers will place plate blocks. Except Bedrock plate ofc.  
+  If set to true, players will be able to pickup plate blocks by Crouch-Attching. Except Bedrock plate ofc.  
   Disabling this doesn't affect trays.   
   Default: true  
   
